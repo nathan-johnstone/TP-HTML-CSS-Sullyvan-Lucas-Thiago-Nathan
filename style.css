@@ -1,0 +1,172 @@
+/*
+vert clair  #74E66E 
+vert        #4D9945 
+vert foncé  #374D35 
+blanc       #F2FCF2 
+noir        #001A00
+*/
+
+/* NATHAN */
+
+*{
+    font-family: "Montserrat", sans-serif;
+}
+
+header{
+    background: linear-gradient(to left bottom, #374d35, #4d9945);
+    margin: 0;
+}
+
+h1{
+    color: #f2fcf2;
+    padding: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+header p{
+    color: #f2fcf2;
+    padding-bottom: 20px;
+    margin: 0;
+    text-align: center;
+}
+
+#nathan{
+    padding: 20px 0;
+}
+
+#antenne{
+    font-size: 200px;
+    line-height: 0.7;
+    color: #000;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#tv{
+    width: 90vh;
+    margin: auto;
+    background: #888;
+    border: #888 solid 20px;
+    border-radius: 10px;
+}
+
+#screen{
+    background: #243258;
+    aspect-ratio: 4/3;
+    position: relative;
+    overflow: hidden;
+}
+
+#dvd{
+    width: 150px;
+    height: 100px;
+    animation: dvd 20s linear infinite;
+    position: absolute;
+}
+
+@keyframes dvd {
+    0% {
+        top: 0;
+        left: 0;
+    }
+
+    11% {
+        top: calc(100% - 100px);
+        left: calc(80% - 150px);
+    }
+
+    14% {
+        top: calc(80% - 100px);
+        left: calc(100% - 150px);
+    }
+
+    22% {
+        top: 0;
+        left: 50%;
+    }
+
+    28% {
+        top: 50%;
+        left: 0;
+    }
+
+    32% {
+        top: calc(100% - 100px);
+        left: 20%;
+    }
+
+    43% {
+        top: 20px;
+        left: calc(100% - 150px);
+    }
+
+    44% {
+        top: 0;
+        left: calc(100% - 150px - 20px);
+    }
+
+    53% {
+        top: 40%;
+        left: 0;
+    }
+
+    60% {
+        top: calc(100% - 100px);
+        left: calc(60% - 150px);
+    }
+
+    64% {
+        top: calc(80% - 100px);
+        left: calc(100% - 150px);
+    }
+
+    72% {
+        top: 0;
+        left: 50%;
+    }
+
+    77% {
+        top: 30%;
+        left: 0;
+    }
+
+    87% {
+        top: calc(100% - 100px);
+        left: calc(90% - 150px);
+    }
+
+    88% {
+        top: calc(90% - 100px);
+        left: calc(100% - 150px);
+    }
+
+    100% {
+        top: 0;
+        left: 0;
+    }
+}
+
+#tvbtns{
+    padding-top: 10px;
+}
+
+#blason{
+    display: none;
+}
+
+picture > img{
+    max-width: 100%;
+}
+
+@media screen and (max-width: 900px){
+    #antenne, #tv, #dvd{
+        display: none;
+    }
+    #blason{
+        display: block;
+    }
+}
+
+/* FIN NATHAN */
