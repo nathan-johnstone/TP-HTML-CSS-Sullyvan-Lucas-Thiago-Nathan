@@ -91,4 +91,15 @@ h2 {
 .info-row.highlight .date {
   color: #74E66E;
 }
+
+/* Style par défaut (Mobile First ou Desktop First) */
+/* .calendrier-card { width: 100%; } */
+
+/* Si l'écran fait 360px ou moins de large */
+@media (max-width: 360px) {
+    .dates-head { display:none }
+    .info-row { flex-direction: column; }
+    .h2 { font-size: 1.2rem; }
+}
+
 /*FIN THIAGO*/
