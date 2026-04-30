@@ -4,11 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <title>Document</title>
 </head>
 <body>
     <main>
-        
+        <section id="lucas">
+            <article class="activite">
+                <h2>Callisthénie</h2>
+                <p>Vous avez remarqué ? Chaque jour, un petit groupe d'individus disparaît. Mais que font-ils ? Où vont-ils ? Après avoir marché plusieurs minutes dans les bois, ils vont combattre des monstres de fer appelés <a target="_blank" href="https://fr.wikipedia.org/wiki/Callisth%C3%A9nie">callisthénie</a>. En réalité, ces valeureux guerriers qui, pendant leur matinée, ont travaillé leur esprit, vont tous les midis travailler leur corps.</p>
+                <img src="./assets/img/SLTNCALI.jpg" alt="Pas d'image">
+            </article>
+            <article class="activite">
+                <h2>1,2,3... Et c'est Codé !</h2>
+                <p>Vous avez remarqué ? Chaque jour, un petit groupe d'individus disparaît. Mais que font-ils ? Où vont-ils ? Après avoir marché plusieurs minutes dans les bois, ils vont combattre des monstres de fer appelés <a target="_blank" href="https://fr.wikipedia.org/wiki/D%C3%Aem9veloppeur_web">developpeur web</a>. En réalité, ces valeureux guerriers qui, pendant leur matinée, ont travaillé leur esprit, vont tous les midis travailler leur corps.</p>
+                <img src="./assets/img/SLTNCODE.png" alt="Pas d'image">
+            </article>
+            <article class="activite">
+                <h2>Jeu de rôle</h2>
+                <p>Vous avez remarqué ? Chaque jour, un petit groupe d'individus disparaît. Mais que font-ils ? Où vont-ils ? Après avoir marché plusieurs minutes dans les bois, ils vont combattre des monstres de fer appelés <a target="_blank" href="">les jeux de rôle</a>. En réalité, ces valeureux guerriers qui, pendant leur matinée, ont travaillé leur esprit, vont tous les midis travailler leur corps.</p>
+                <img src="./assets/img/SLTNJDR.jpg" alt="Pas d'image">
+            </article>
+            <article class="activite">
+                <h2>Secourisme</h2>
+                <p>Vous avez remarqué ? Chaque jour, un petit groupe d'individus disparaît. Mais que font-ils ? Où vont-ils ? Après avoir marché plusieurs minutes dans les bois, ils vont combattre des monstres de fer appelés <a target="_blank" href="https://fr.wikipedia.org/wiki/Secourisme">secourisme</a>. En réalité, ces valeureux guerriers qui, pendant leur matinée, ont travaillé leur esprit, vont tous les midis travailler leur corps.</p>
+                <img src="./assets/img/SLTNSECOURISME.jpg" alt="Pas d'image">
+            </article>
+            <form action="MonActivite" method="POST">
+                <fieldset>
+                    <legend>Quelle est ton activité favorite</legend>
+                    <div id="rien"><input type="radio" id="PasActivite" name="radio" value="PasLeTemps" checked><label for="PasActivite">  Pas le temps, je suis occupé à ne rien faire</label></div>
+                    <div><input type="radio" id="Callisthenie" name="radio" value="Callisthenie"><label for="Callisthenie">  Le sport pour un corps sain</label></div>
+                    <div><input type="radio" id="Code" name="radio" value="LeCode"><label for="Code">  Le code pour un esprit sain</label></div>
+                    <div><input type="radio" id="JDR" name="radio" value="Jeu de role"><label for="JDR">  J'aime les jeux de role </label></div>
+                    <div><input type="radio" id="Secourisme" name="radio" value=""><label for="Secourisme">  Je ne suis ni un oiseau, ni un avion je suis superman!</label></div>
+                </fieldset>
+            </form>
+        </section>
     </main>
 </body>
 </html>
