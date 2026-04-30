@@ -1,0 +1,53 @@
+*{
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#sully{
+    text-align: center;
+    padding: 50px 20px;
+    margin: auto;
+    border: 1px solid black;
+    border-radius: 15px;
+    background: linear-gradient(to left, #74E66E, #4D9945, #374D35);
+    max-width: 1000px;
+}
+
+.card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 50px;
+    padding: 20px 20px;
+    
+}
+
+.imagecard{
+    box-shadow: 0 5px 15px black;
+    border-radius: 15px;
+    padding: 10px;
+    background: #F2FCF2;
+    flex: 1 300px;
+}
+
+.card img{
+    width: 100%;
+    max-width: 100px;
+    border-radius: 15px;
+}
+
+.imagecard p{
+    font-weight: bold;
+    margin: 20px;
+}
+
+h2{
+    color: #F2FCF2;
+}
+
+.imagecard:hover{
+    transform: scale(1.2);
+    transition: 0.5s ease;
+}
